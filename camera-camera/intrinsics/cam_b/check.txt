@@ -1,0 +1,26 @@
+OpenCV 4.5.4: board found in 38/38 images, size (1920, 1536)
+
+[plumb_bob k3=0 (ROS default)] RMS 0.341 px  fx 1867.6 fy 1865.5 cx 932.4 cy 725.2  HFOV 54.4 deg
+  dist [-0.4748  0.2004  0.0011  0.0005  0.    ]
+
+[plumb_bob k1-k3] RMS 0.338 px  fx 1873.0 fy 1869.7 cx 932.6 cy 711.2  HFOV 54.3 deg
+  dist [-0.492   0.2741  0.0026  0.0006 -0.0899]
+
+[rational (k1-k6)] RMS 0.337 px  fx 1874.2 fy 1870.6 cx 931.9 cy 708.5  HFOV 54.2 deg
+  dist [-0.5451 -0.7708  0.003   0.0006 -0.6883 -0.0625 -0.9982 -1.3291  0.
+  0.      0.      0.      0.      0.    ]
+
+saved camera-camera/intrinsics/cam_b.yaml
+
+Per-view RMS (k3=0 model): median 0.298, max 0.665
+  left-0004.png: 0.665 px
+  left-0003.png: 0.514 px
+  left-0002.png: 0.492 px
+  left-0013.png: 0.468 px
+  left-0006.png: 0.455 px
+
+Corner coverage (4x4 grid over the image, corners per cell):
+     61    57    60   103
+     33    71   133    49
+     28    75    68    25
+     56    23    40    30

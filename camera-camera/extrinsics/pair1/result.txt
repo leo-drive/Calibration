@@ -1,0 +1,23 @@
+loaded 24 cached pairs
+OpenCV 4.5.4: 24 usable pairs
+
+stereoCalibrate RMS 0.621 px over 24 pairs (intrinsics fixed)
+cam_a -> cam_b  (p_b = R p_a + t)
+  R =
+[[ 0.78604  0.06924  0.61429]
+ [-0.06038  0.99756 -0.03518]
+ [-0.61522 -0.00944  0.7883 ]]
+  t = [-0.0519  0.0013  0.0322] m   |t| = 6.1 cm
+  angle between optical axes 37.97 deg   (RQ euler x,y,z: -0.69, 37.97, -4.39 deg)
+
+In-sample transfer error cam_a->cam_b: median 0.85 px, max 1.53 px
+  pair 0014: 1.53 px  (board 0.62 m from cam_a)
+  pair 0017: 1.36 px  (board 0.67 m from cam_a)
+  pair 0023: 1.19 px  (board 0.64 m from cam_a)
+  pair 0022: 1.17 px  (board 0.63 m from cam_a)
+  pair 0018: 1.15 px  (board 0.74 m from cam_a)
+
+Held-out (5-fold) transfer error: median 0.85 px, 90th pct 1.27 px
+Fold spread: axis angle 37.96-37.98 deg, baseline 6.1-6.1 cm
+
+saved camera-camera/extrinsics/cam_a_to_cam_b.yaml

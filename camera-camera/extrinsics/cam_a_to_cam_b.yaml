@@ -1,0 +1,5 @@
+# cam_a -> cam_b extrinsics, p_b = R p_a + t (metres). stereoCalibrate, intrinsics fixed.
+# 24 pairs, RMS 0.621 px, held-out transfer median 0.85 px
+# optical-axis angle 37.97 deg, baseline 6.1 cm
+R: [0.78603813, 0.06923947, 0.61428817, -0.06038071, 0.99755539, -0.03517676, -0.61522210, -0.00944088, 0.78829731]
+t: [-0.051864, 0.001348, 0.032208]

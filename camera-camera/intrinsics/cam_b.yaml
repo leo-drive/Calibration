@@ -1,0 +1,21 @@
+# 38 views, RMS reprojection error 0.341 px (OpenCV 4.5.4, plumb_bob, k3 fixed at 0)
+image_width: 1920
+image_height: 1536
+camera_name: cam_b
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [1867.593022, 0.000000, 932.426973, 0.000000, 1865.515522, 725.245577, 0.000000, 0.000000, 1.000000]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [-0.474823, 0.200444, 0.001113, 0.000526, 0.000000]
+rectification_matrix:
+  rows: 3
+  cols: 3
+  data: [1, 0, 0, 0, 1, 0, 0, 0, 1]
+projection_matrix:
+  rows: 3
+  cols: 4
+  data: [1867.593022, 0.000000, 932.426973, 0.000000, 0.000000, 1865.515522, 725.245577, 0.000000, 0.000000, 0.000000, 1.000000, 0.000000]
