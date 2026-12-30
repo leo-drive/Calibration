@@ -1,0 +1,8 @@
+cam_b_optical_frame:
+  hesai_lidar:
+    x: -0.137037
+    y: -0.022891
+    z: 0.047178
+    roll: 1.313036
+    pitch: -1.341432
+    yaw: 0.253371
